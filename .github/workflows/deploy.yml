@@ -18,7 +18,7 @@ jobs:
       - name: Display Secret
         env:
           DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
-        run: echo "Valeur du secret DEPLOY_TOKEN : $DEPLOY_TOKEN"
+        run: echo "Valeur du secret DEPLOY_TOKEN :$DEPLOY_TOKEN"
 
       - name: End Deployment
         run: echo "Déploiement terminé par [KENGNE Lindsay]"
